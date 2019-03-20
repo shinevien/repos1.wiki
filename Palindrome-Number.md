@@ -36,5 +36,5 @@ class Solution {
 Note: some cases need to take care: 1000000001, 100000021. `findMax` the `ret` needs to use long, if use int it will have overflow problem.
 
 ### Analysis
-We can improve the solution to reverse half part of integer, like 1221: the first half part is `12' the last half part is `21` the reverse is '12'. We will have first half part `12` = reversed last half part `12`.
+We can improve the solution to reverse half part of integer, like `1221`: the first half part is `12` the last half part is `21` the reverse is `12`. We will have first half part `12` = reversed last half part `12`.
 
